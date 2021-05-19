@@ -15,16 +15,22 @@ Welcome to the Project-B wiki!
      2) joints
           hinge joint to connect jib from mast, configurable joint to connect trolley and hook;
      3) colliders
-          virtual player box, cubes box, spheres sphere, others mesh;
-3. Operation Control:
-     1) script: (before 30th April)
-         (1) Box_driver
-         (2) Free_camera
-         (3) CameraCenter
-         (4) Hoist
-         (5) Detector
-         (6) Primitive_Generator
-
+          virtual player-box, cubes-box, spheres-sphere, others-mesh;
+3. Operation Control:(scripts)
+     1) Box_driver 
+          1. driver vision angle control(mouse);
+          2. trolley position and hook up down limit control(keyboard);
+          3. jib auto rotation when camera is switch to trolley's and mouse click on object;
+     2) Free_camera
+          > basically same as in-class lab used, y-position control removed, serves as virtual player walking subject to gravity;
+     3) CameraCenter
+          > basically same as in-class lab used, switching camera between trolley's and virtual player's;
+     4) Hoist
+          > rewrite in-class code, position control removed, joint distance between hook and object reduced, serves as hook lock subject to gravity;
+     5) Detector
+          1. object reaching destination detection, check whether objects are hitting the destination platform(box collider);
+     6) Primitive_Generator
+          > basically same as in-class lab used
 4. Lifting Task: 
      1) game: lifting item and releasing to correct destination
      2) collision detection to check whether the objects are released above the destination;
