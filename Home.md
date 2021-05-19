@@ -7,6 +7,8 @@ Welcome to the Project-B wiki!
           using visual model provided in class;
      2) environment 
           using low poly road model from assets store;
+![](https://github.com/vm6ru8qo4/Project-B/blob/12e20142155de120709f8c80882969435779528e/01_overall%20layout.png)
+![](https://github.com/vm6ru8qo4/Project-B/blob/12e20142155de120709f8c80882969435779528e/02_Game%20Scene.png)
      3) objects
           using primitive prefabs : cubes and spheres;
 2. Physics Model: 
@@ -37,7 +39,10 @@ Welcome to the Project-B wiki!
           > basically same as in-class lab used;
 4. Lifting Task: 
      1) game: lifting item and releasing to correct destination;
+![](https://github.com/vm6ru8qo4/Project-B/blob/12e20142155de120709f8c80882969435779528e/03_Detect%20item%20and%20change%20color.png)
+![](https://github.com/vm6ru8qo4/Project-B/blob/12e20142155de120709f8c80882969435779528e/04_Pick%20item%20and%20change%20color.png)
      2) collision detection to check whether the objects are released above the destination;
+![](https://github.com/vm6ru8qo4/Project-B/blob/12e20142155de120709f8c80882969435779528e/05_landing%20sucessfully!.png)
 5. Bonus:
      1) virtual player move control as a work supervisor;
      2) camera switch between trolley and virtual player to get clear on the situation;
